@@ -34,28 +34,28 @@ Steven has more in his files in different formats, but if he has to choose for t
     
 ## sed
 
-** print a specific line **
+**print a specific line**
 
     sed -n '4p' 
     sed '4!d'
 
 ## history 
 
-** list commands that you use often **
+**list commands that you use often**
 
     history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
 
-** repeats last command **
+**repeats last command**
 
     !!
     
-** repeats the nth command in the history **
+**repeats the nth command in the history**
 
     !n
 
 ## ping
 
-** ping all hosts on 192.168.1.0/24 **
+**ping all hosts on 192.168.1.0/24**
 
     ping -b 192.168.0.255
 
