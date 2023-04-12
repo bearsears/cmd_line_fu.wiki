@@ -30,9 +30,13 @@ That will change your life :p
 
     - Simple command to a tar path
 ## curl
+
 **Find weather**
+    
     curl wttr.in
+
 **Find public address**
+    
     curl ifconfig.me
     
 
