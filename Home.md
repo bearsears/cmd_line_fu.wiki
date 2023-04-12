@@ -20,15 +20,8 @@ You will find a trivial and time (life) saving command
 That will change your life :p 
 
 # Steven's Commands
-## tar
+Steven has more in his files in different formats, but if he has to choose for the wiki,
 
-    write files to or retrieve files from an archive storage</p>
-
-**Simple tar command**
-
-    tar -cvzf file.tar.gz path
-
-    - Simple command to a tar path
 ## curl
 
 **Find weather**
@@ -39,41 +32,33 @@ That will change your life :p
     
     curl ifconfig.me
     
+## sed
 
-cat /dev/urandom | hexdump -C | grep "ca fe"
-    looks cool.
-    great way to pretending to look busy 
-    I hope I can get a job where I can do this. Drink coffee and run this.
+** print a specific line **
 
-watch -n 1 "netstat -tpanl | grep ESTABLISHED"
-    monitor TCP opened connections
+    sed -n '4p' 
+    sed '4!d'
 
-awk "NR==4" 
-sed -n '4p' 
-sed '4!d'
-    print just line 4 from a textfile
-    append a file name after.
+## history 
 
-history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
-    this will list commands that you use often
+** list commands that you use often **
 
-!!
-    repeats last command
+    history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
 
-!n
-    repeats the nth command on the history 
-    really useful if the level is too deep, and you do not want to retype
+** repeats last command **
+
+    !!
     
-nmap -sP 192.168.1.100-254
-    pinging a range of ip addresses.
-    i know fping works too but nmap just has so much options.
+** repeats the nth command in the history **
 
-ping xxx.xxx.xxx.xxx size 1024 repeat 100
-    ping a certain address with size of 1024 bytes 100 times.
+    !n
 
-ping -b 192.168.0.255
-    ping all hosts on 192.168.1.0/24
-    this command makes connections of what we learned. 
+## ping
+
+** ping all hosts on 192.168.1.0/24 **
+
+    ping -b 192.168.0.255
+
 # Young's Commands
 ## awk
 
