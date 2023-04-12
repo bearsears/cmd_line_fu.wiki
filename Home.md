@@ -28,7 +28,7 @@ Steven has more in his files in different formats, but if he has to choose for t
     
     curl wttr.in
 
-**Find public address**
+**Find your public address**
     
     curl ifconfig.me
     
