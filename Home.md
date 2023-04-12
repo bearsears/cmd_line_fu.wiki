@@ -3,6 +3,22 @@ Welcome to the cmd_line_fu wiki!
 # Introduction
 This project is completed by Steven Suh and Young Lee for ACIT 4421. We compiled commands we found impressive from the commandlinefu website and put them on github. 
 
+# What commandlinufu.com is 
+It is an website that hosts creative ways that people use command line to solve a problem.
+
+On the top right there are four options 
+* Latest
+* All time greats
+* Hot this month
+* The wicked
+* Random
+
+Feel free to browse around this very nerdy website.
+
+You will find a trivial and time (life) saving command
+
+That will change your life :p 
+
 # Steven's Commands
 
 # Young's Commands
