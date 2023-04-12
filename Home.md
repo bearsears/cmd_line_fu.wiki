@@ -20,11 +20,21 @@ You will find a trivial and time (life) saving command
 That will change your life :p 
 
 # Steven's Commands
+## tar
+
+    write files to or retrieve files from an archive storage</p>
+
+**Simple tar command**
+
+    tar -cvzf file.tar.gz path
+
+    - Simple command to a tar path
 ## curl
-> curl wttr.in
-    to find out the current weather in your location from the command line.
-> curl ifconfig.me
-    to find out what your public address is after NAT translation.
+**Find weather**
+    curl wttr.in
+**Find public address**
+    curl ifconfig.me
+    
 
 cat /dev/urandom | hexdump -C | grep "ca fe"
     looks cool.
