@@ -105,17 +105,18 @@ Steven has more in his files in different formats, but if he has to choose for t
 
     mkdir -p -v /home/user/tmp/{dir1,anotherdir,similardir}
 
-# Conclusion
-## Commands that Steven likes from Young's selection.
+# Commands that Steven likes from Young's selection.
 * awk '!x[$0]++' <file>
   * oooh I will use that also, I hate duplicates
 * kali-undercover
   * I definitely want to try.
 
-## Commands that Young likes from Steven's selection.
+# Commands that Young likes from Steven's selection.
 * watch -n 1 "netstat -tpanl | grep ESTABLISHED"
   * monitoring TCP connections sounds pretty handy
 * history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
   * super
 
+# Conclusion
 
+We had fun and nerded out doing this project. We will definitely keep and use one or two for our long careers ahead. See you :)
