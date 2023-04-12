@@ -108,9 +108,9 @@ ping -b 192.168.0.255
 
 # Commands that Steven likes from Young's selection.
 * awk '!x[$0]++' <file>
-* * oooh I will use that also, I hate duplicates
+  * oooh I will use that also, I hate duplicates
 * kali-undercover
-* * I definitely want to try.
+  * I definitely want to try.
 
 
 
