@@ -111,6 +111,11 @@ Steven has more in his files in different formats, but if he has to choose for t
 * kali-undercover
   * I definitely want to try.
 
+# Commands that Young likes from Steven's selection.
+* watch -n 1 "netstat -tpanl | grep ESTABLISHED"
+  * monitoring TCP connections sounds pretty handy
+* history | awk '{a[$2]++}END{for(i in a){print a[i] " " i}}' | sort -rn | head
+  * super
 
 
 # Conclusion
